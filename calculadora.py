@@ -26,3 +26,5 @@ else:
     print("opcao invalida")
 
 print("O resultado é:", resultado)
+
+#Fim do código
